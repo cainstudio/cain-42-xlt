@@ -1,0 +1,9 @@
+{
+ "files": {
+  "cain/xlt/run.py": "b104d19826f7b8a16ee47d885d222303250a4a40a34c02b5f2b993dbb73c1860"
+ },
+ "frozen_at": "2026-11-30T15:51:38Z",
+ "prereg_sha256": "b86c66fbe21dce6cc92fa1ecf446926df782d5275e323da348d303f03b889a19",
+ "schema": "cain42.xlt1.engine_freeze.v1",
+ "study": "XLT-1"
+}

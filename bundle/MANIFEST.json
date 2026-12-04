@@ -1,0 +1,26 @@
+{
+ "created_at": "2026-11-30T16:01:49Z",
+ "engine_withheld": true,
+ "external_review": "NOT_OBTAINED",
+ "files": {
+  "CLAIM.md": "9779ab561104a95b74e3772143e7fd4e8a22f3611208086bbe760b9d9a588aa3",
+  "LIMITATIONS.md": "0843594a6b4c8f0456758a7539e714d67e73806800874f539a542d0c824ae572",
+  "REPORT.md": "072a8a300c65923fa0ee081cdd55f5c7942542a580285f1ffe1cb8194b28801d",
+  "SALTS.revealed.json": "4200185aca2ab968589203f378d48d249f376894932e06a6bc5ca07fb03ca9a9",
+  "XLT1_ENGINE_FREEZE.json": "3178dbb320aff7e88d0fefac4acbcc8d41d17fce4966e644e3c783d9e052f492",
+  "XLT1_HEADROOM.json": "c6dd198a6854f11af95ea8c8f82eead8c58863d44d0443013dcea60f213531cc",
+  "XLT1_PREREGISTRATION.json": "934a32582824969e63976de0706565c02c77073a931102b506cf47561b21b061",
+  "XLT1_ROWS.json": "9ec69e3253e139c3c0ccc8790de07322590f5d4ac00475c475b574b500c1f115",
+  "XLT1_RUN_REPORT.json": "ded3ed5e269761cfa6b52e18e1679c79b834665d02e61a3eb2fd1a8c3a531a4b",
+  "verify_xlt_offline.py": "b3a00a7b2f9a85304e888e23bdcf60ab9caecd916a543ab9bd4e78ddcb705f47"
+ },
+ "merkle_root": "4964448c3eaa3d68e222eff5b1b793a4eae078d70eb17819601e66e6610323b4",
+ "model_calls": 0,
+ "name": "xlt-cross-lineage-transfer-2026-11-30",
+ "pubkey_ed25519": "41b8579e3602b28ec9e4606f069a29b450ddd9c0093571d441c57dcfc68f6780",
+ "schema": "cain42.xlt1.manifest.v1",
+ "signature": "23df13758056787674d864c8ef4858bc1ecd8e6b786fd844a852e330af33a559f18fd997ebbb64a7243b580456fbdf5b5ff12f566c355531f72c15fdfd263306",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "XLT-1",
+ "verifier": "verify_xlt_offline.py"
+}

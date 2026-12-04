@@ -1,0 +1,93 @@
+{
+ "created_at": "2026-11-30T15:51:38Z",
+ "decidability": {
+  "contrast": "verified - fixed on held-out sparse worlds",
+  "paired_unit": "one held-out world (4 regimes x 24 worlds = 96 per salt)",
+  "rule": "CONFIRMED / INFORMATIVE_NULL / UNDERPOWERED / NEGATIVE, computed from the paired SD",
+  "sesoi": 0.1
+ },
+ "design": {
+  "K": 40,
+  "admission_margin": 0.05,
+  "configs": 24,
+  "default": [
+   4,
+   1.5,
+   0.5
+  ],
+  "headroom_audit": {
+   "apparent": "per-world max over 24 configurations minus the fixed configuration",
+   "paired_unit": "world",
+   "splits": 200,
+   "transferable": "select best configuration on one half, evaluate on the other"
+  },
+  "heldout": [
+   "ho|bimodal",
+   "ho|negative",
+   "ho|heavytail",
+   "ho|noshock",
+   "ho|null"
+  ],
+  "heldout_regimes": 5,
+  "phases": [
+   "joint search of 24 configurations on meta-dev",
+   "independent verify split; adopt the first ranked configuration that beats fixed by >= 0.05",
+   "held-out evaluation of every configuration on every world"
+  ],
+  "salts": 2,
+  "sesoi": 0.1,
+  "source_regimes": 2,
+  "tune_regimes": 5,
+  "worlds": {
+   "heldout": 24,
+   "tune": 12,
+   "verify": 12
+  }
+ },
+ "engine_files": {
+  "cain/xlt/run.py": "b104d19826f7b8a16ee47d885d222303250a4a40a34c02b5f2b993dbb73c1860"
+ },
+ "hypotheses": {
+  "H1": "apparent per-world headroom over fixed >= 0.15 (a non-trivial gap exists)",
+  "H10": "H1-H4, H6 and H8 repeat on salt 2",
+  "H2": "the cross-validated gain of selecting the best configuration is < SESOI: 95% upper bound < 0.10",
+  "H3": "median split-half Spearman rank correlation across the 24 configurations <= 0.50",
+  "H4": "the OEL-gated configuration does not beat fixed on held-out sparse regimes (not CONFIRMED at 0.10)",
+  "H5": "verified >= tuned - 0.05 (the verification gate does not hurt versus unverified tuning)",
+  "H6": "verified >= random - 0.10 (flat-design prediction: equivalence, not superiority)",
+  "H7": "source regimes: verified >= fixed - 0.05",
+  "H8": "held-out null: verified mean false <= 0.10; no arm exceeds its budget",
+  "H9": "held-out no-shock: verified >= fixed - 0.05"
+ },
+ "pilot": {
+  "headroom": {
+   "pilot-xlt-alpha": {
+    "apparent": 0.25,
+    "cv_gain": -0.018,
+    "spearman_median": 0.165
+   },
+   "pilot-xlt-beta": {
+    "apparent": 0.271,
+    "cv_gain": 0.066,
+    "spearman_median": 0.098
+   }
+  },
+  "note": "Two non-sealed pilot salts (8/8/12 worlds). The pilot showed an apparent per-world headroom of ~0.25 of 3 with unreliable configuration ranking. Two thresholds were restated before this freeze: H2 now tests the 95% upper bound < SESOI (0.10) rather than mean <= 0.05, and H6 now tests equivalence (verified >= random - 0.10) rather than a 0.05 non-inferiority margin. Both changes widen the flat-design prediction; neither followed a sealed result.",
+  "sparse_avg": {
+   "fixed": 2.4583,
+   "oracle": 2.7083,
+   "random": 2.4792,
+   "tuned": 2.3125,
+   "verified": 2.4167
+  },
+  "supported": "16/18",
+  "verdict": "NOT_SUPPORTED"
+ },
+ "prereg_sha256": "b86c66fbe21dce6cc92fa1ecf446926df782d5275e323da348d303f03b889a19",
+ "question": "OEL-3 verified a joint-search + held-out-verification macro in the research-macro lineage. SIA-6's discovery method has three interacting design knobs (reference-panel size, adaptive pairing threshold, block fraction) that were never searched. Does the OEL macro transfer to this other lineage's design problem: is there headroom that a tuning procedure can capture out of sample, or is the apparent per-world oracle gap selection noise?",
+ "salt_commitment": "8a89091d8232fd0ab663ecfe4dac3f361763014e2fb15adc15caea959066d310",
+ "schema": "cain42.xlt1.preregistration.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "XLT-1",
+ "title": "Cross-lineage transfer: the OEL joint-search macro applied to the SIA method design"
+}

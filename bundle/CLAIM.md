@@ -1,0 +1,3 @@
+C-XLT1 — status `NOT_SUPPORTED`.
+
+The OEL joint-search + held-out-verification macro was ported to the SIA-6 method design (24 configurations of reference panel, pairing threshold and block fraction). The design has an apparent per-world headroom of 0.115/0.281 of 3, but the split-half transferable gain is -0.052/+0.094 and the configuration ranking is unreliable (rho 0.163/0.400). The held-out effect of the gated configuration has opposite signs on the two salts (-0.073/+0.094). No cross-lineage transfer of the macro is established. This is a sealed negative with a measured diagnosis, not a capability gain.

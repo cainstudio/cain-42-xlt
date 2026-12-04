@@ -1,0 +1,86 @@
+{
+ "schema": "cain42.xlt1.tamper.v1",
+ "study": "XLT-1",
+ "cases": [
+  {
+   "case": "row",
+   "expected": "every cell recomputes",
+   "failed": [
+    "every cell recomputes",
+    "arm rows match the configuration matrix",
+    "decidability recomputes",
+    "sparse headline"
+   ],
+   "ok": true
+  },
+  {
+   "case": "hypothesis",
+   "expected": "every hypothesis recomputes",
+   "failed": [
+    "every hypothesis recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "prereg",
+   "expected": "prereg hash",
+   "failed": [
+    "prereg hash"
+   ],
+   "ok": true
+  },
+  {
+   "case": "verdict",
+   "expected": "verdict",
+   "failed": [
+    "verdict"
+   ],
+   "ok": true
+  },
+  {
+   "case": "salt",
+   "expected": "salt commitment",
+   "failed": [
+    "salt commitment",
+    "salts used"
+   ],
+   "ok": true
+  },
+  {
+   "case": "decidability",
+   "expected": "decidability recomputes",
+   "failed": [
+    "decidability recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "headroom",
+   "expected": "headroom recomputes",
+   "failed": [
+    "headroom recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "manifest-hash",
+   "expected": "file hashes",
+   "failed": [
+    "manifest signature",
+    "file hashes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "signature",
+   "expected": "manifest signature",
+   "failed": [
+    "manifest signature"
+   ],
+   "ok": true
+  }
+ ],
+ "passed": 9,
+ "total": 9,
+ "all_rejected": true
+}
